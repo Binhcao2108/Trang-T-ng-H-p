@@ -1,0 +1,6 @@
+{
+  "name": "Tổng Hợp Báo Cáo",
+  "description": "Trang tổng hợp các dự án và web báo cáo",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
