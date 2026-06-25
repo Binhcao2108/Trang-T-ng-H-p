@@ -1,4 +1,4 @@
-import { FileCheck, BarChart, Network, FileText, BookOpen } from 'lucide-react';
+import { FileCheck, BarChart, Network, FileText, BookOpen, LineChart } from 'lucide-react';
 
 export const projects = [
   {
@@ -45,5 +45,14 @@ export const projects = [
     icon: BookOpen,
     color: 'bg-rose-500',
     category: 'Tài Liệu'
+  },
+  {
+    id: 'cl-phat-sinh',
+    title: 'Phân Tích CL Phát Sinh',
+    description: 'Hệ thống theo dõi và phân tích chất lượng phát sinh.',
+    url: 'https://theo-d-i-cl.vercel.app/',
+    icon: LineChart,
+    color: 'bg-purple-500',
+    category: 'Phân Tích Dữ Liệu'
   }
 ];
