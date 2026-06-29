@@ -50,7 +50,7 @@ export const projects = [
     id: 'cl-phat-sinh',
     title: 'Phân Tích CL Phát Sinh',
     description: 'Hệ thống theo dõi và phân tích chất lượng phát sinh.',
-    url: 'https://ktv-analytics-dashboard-295965621946.asia-southeast1.run.app',
+    url: 'https://ktv-analytics-dashboard-ph-n-t-ch-clps-295965621946.asia-southeast1.run.app/',
     icon: LineChart,
     color: 'bg-purple-500',
     category: 'Phân Tích Dữ Liệu'
