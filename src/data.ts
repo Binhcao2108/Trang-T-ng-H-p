@@ -1,4 +1,4 @@
-import { FileCheck, BarChart, Network, FileText, BookOpen, LineChart } from 'lucide-react';
+import { FileCheck, BarChart, Network, FileText, BookOpen, LineChart, PieChart } from 'lucide-react';
 
 export const projects = [
   {
@@ -50,9 +50,18 @@ export const projects = [
     id: 'cl-phat-sinh',
     title: 'Phân Tích CL Phát Sinh',
     description: 'Hệ thống theo dõi và phân tích chất lượng phát sinh.',
-    url: 'https://ktv-analytics-dashboard-ph-n-t-ch-clps-295965621946.asia-southeast1.run.app/',
+    url: 'https://theo-d-i-cl.vercel.app/',
     icon: LineChart,
     color: 'bg-purple-500',
+    category: 'Phân Tích Dữ Liệu'
+  },
+  {
+    id: 'tong-hop-clps-cll',
+    title: 'Tổng Hợp Báo Cáo CLPS Tháng & CLL KTV',
+    description: 'Hệ thống tổng hợp báo cáo CLPS của tháng và CLL của KTV.',
+    url: 'https://nh-gi-ktv-test-295965621946.asia-southeast1.run.app',
+    icon: PieChart,
+    color: 'bg-cyan-500',
     category: 'Phân Tích Dữ Liệu'
   }
 ];
