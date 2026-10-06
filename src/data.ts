@@ -59,7 +59,7 @@ export const projects = [
     id: 'tong-hop-clps-cll',
     title: 'Tổng Hợp Báo Cáo CLPS Tháng & CLL KTV',
     description: 'Hệ thống tổng hợp báo cáo CLPS của tháng và CLL của KTV.',
-    url: 'https://nh-gi-ktv-test-295965621946.asia-southeast1.run.app',
+    url: 'https://baocaoktv.vercel.app/',
     icon: PieChart,
     color: 'bg-cyan-500',
     category: 'Phân Tích Dữ Liệu'

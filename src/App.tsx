@@ -86,8 +86,17 @@ export default function App() {
                           <div className={`p-3.5 rounded-xl text-white ${project.color} shadow-[0_0_15px_rgba(0,0,0,0.3)] group-hover:scale-110 group-hover:rotate-3 transition-all duration-300`}>
                             <Icon className="w-6 h-6" />
                           </div>
-                          <div className="p-2 rounded-full bg-slate-800/80 text-slate-400 group-hover:bg-cyan-500/20 group-hover:text-cyan-400 transition-colors backdrop-blur-sm border border-slate-700/50 group-hover:border-cyan-500/30">
-                            <ExternalLink className="w-5 h-5" />
+                          <div className="flex items-center gap-2.5">
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-950/60 text-emerald-400 border border-emerald-500/30 shadow-[0_0_10px_rgba(16,185,129,0.15)] backdrop-blur-sm">
+                              <span className="relative flex h-2 w-2">
+                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                              </span>
+                              <span>Hoạt động</span>
+                            </span>
+                            <div className="p-2 rounded-full bg-slate-800/80 text-slate-400 group-hover:bg-cyan-500/20 group-hover:text-cyan-400 transition-colors backdrop-blur-sm border border-slate-700/50 group-hover:border-cyan-500/30">
+                              <ExternalLink className="w-4 h-4" />
+                            </div>
                           </div>
                         </div>
                         <div className="relative z-10 flex-1 flex flex-col justify-end">
